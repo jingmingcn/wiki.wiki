@@ -75,7 +75,7 @@ Reference: [https://github.com/prometheus/pushgateway](https://github.com/promet
 
 See [Client Python](https://github.com/prometheus/client_python#exporting-to-a-pushgateway)
 
-```python
+```Python
 from prometheus_client import CollectorRegistry, Gauge, push_to_gateway
 
 registry = CollectorRegistry()
