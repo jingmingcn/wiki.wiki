@@ -56,6 +56,8 @@ Restart Prometheus. `$ service prometheus restart`
 
 ### Use pushgateway to collect metrics.
 
+#### The command line way
+
 Push something more complex into the group identified by {job="some_job",instance="some_instance"}.
 
 ```Bash
@@ -68,6 +70,10 @@ another_metric 2398.283
 EOF
 ```
 Reference: [https://github.com/prometheus/pushgateway](https://github.com/prometheus/pushgateway)
+
+#### The python way
+
+See [Client Python](https://github.com/prometheus/client_python#exporting-to-a-pushgateway)
 
 
 
